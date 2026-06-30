@@ -1,0 +1,2730 @@
+[
+  {
+    "id": "1781187052976-c57fcf64",
+    "question": "frais d'inscription",
+    "asked_at": "2026-06-11T14:10:52Z",
+    "found": true,
+    "needs_review": false,
+    "review_reason": "answered",
+    "translation_missing": false,
+    "detected_language": "fr",
+    "answer_language": "fr",
+    "score": 0.9231,
+    "matched_question": "Quels sont les frais d'inscription en formation initiale ?",
+    "category": "Frais de scolarité - Formation initiale",
+    "suggestions": [
+      {
+        "faq_id": "46",
+        "question": "Quels sont les frais d'inscription en formation initiale ?",
+        "category": "Frais de scolarité - Formation initiale",
+        "score": 0.9231,
+        "translation_missing": false
+      },
+      {
+        "faq_id": "63",
+        "question": "Quels sont les frais d'étude du dossier de candidature ?",
+        "category": "Dossier étudiant",
+        "score": 0.8929,
+        "translation_missing": false
+      },
+      {
+        "faq_id": "61",
+        "question": "Quels documents sont demandés pour l'inscription ?",
+        "category": "Dossier étudiant",
+        "score": 0.8814,
+        "translation_missing": false
+      }
+    ]
+  },
+  {
+    "id": "1781167392008-3c767d29",
+    "question": "frais d'inscription",
+    "asked_at": "2026-06-11T08:43:12Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "Quels sont les frais d'inscription en formation initiale ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1781165551383-fc2e341f",
+    "question": "quels sont les frais d'inscription ?",
+    "asked_at": "2026-06-11T08:12:31Z",
+    "found": true,
+    "score": 0.9583,
+    "matched_question": "Quels sont les frais d'inscription en formation initiale ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1781165493160-6e19dcbb",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-11T08:11:33Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1781086374285-dedc3296",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-10T10:12:54Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1781086373750-9de5ebc1",
+    "question": "je veux savoir les fillieres master que vous avez ?",
+    "asked_at": "2026-06-10T10:12:53Z",
+    "found": true,
+    "score": 0.9583,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1781086372210-3f5b6f57",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-10T10:12:52Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780910152231-8a40b6a2",
+    "question": "frais d'inscription",
+    "asked_at": "2026-06-08T09:15:52Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "Quels sont les frais d'inscription en formation initiale ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780909834263-d8061dcf",
+    "question": "je peus savoir les fillieres que vous avez ?",
+    "asked_at": "2026-06-08T09:10:34Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780909819735-8d0ba2cc",
+    "question": "les filieres que vous avez ?",
+    "asked_at": "2026-06-08T09:10:19Z",
+    "found": true,
+    "score": 0.7478,
+    "matched_question": "Quelles filières existent en management ? / Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780909804525-0f2da0d4",
+    "question": "les master management que vous proposez ?",
+    "asked_at": "2026-06-08T09:10:04Z",
+    "found": true,
+    "score": 0.9583,
+    "matched_question": "Quels niveaux de diplôme sont proposés en management ?",
+    "category": "Formations – Management"
+  },
+  {
+    "id": "1780909781564-24e8f239",
+    "question": "les frais d'inscirption pour master",
+    "asked_at": "2026-06-08T09:09:41Z",
+    "found": false,
+    "score": 1.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780909002385-97daca2e",
+    "question": "les frais d'inscirption pour master",
+    "asked_at": "2026-06-08T08:56:42Z",
+    "found": false,
+    "score": 1.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780908976719-3932dfee",
+    "question": "les master management que vous proposez ?",
+    "asked_at": "2026-06-08T08:56:16Z",
+    "found": true,
+    "score": 0.9583,
+    "matched_question": "Quels niveaux de diplôme sont proposés en management ?",
+    "category": "Formations – Management"
+  },
+  {
+    "id": "1780908956266-d66c51ec",
+    "question": "les filieres que vous avez ?",
+    "asked_at": "2026-06-08T08:55:56Z",
+    "found": true,
+    "score": 0.7478,
+    "matched_question": "Quelles filières existent en management ? / Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780908743488-761a7b1f",
+    "question": "je peus savoir les fillieres que vous avez ?",
+    "asked_at": "2026-06-08T08:52:23Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780654592637-80423409",
+    "question": "je veux savoir les fillieres master que vous avez ?",
+    "asked_at": "2026-06-05T10:16:32Z",
+    "found": true,
+    "score": 0.9583,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780654411094-f8397eb1",
+    "question": "je veux savoir les fillieres master que vous avez ?",
+    "asked_at": "2026-06-05T10:13:31Z",
+    "found": true,
+    "score": 0.9,
+    "matched_question": "Quelles filières existent en management ? / Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780654254294-ea7fb233",
+    "question": "je veux savoir les fillieres master que vous avez ?",
+    "asked_at": "2026-06-05T10:10:54Z",
+    "found": true,
+    "score": 0.9,
+    "matched_question": "Quelles filières existent en management ? / Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780653557594-55200ec4",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-05T09:59:17Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780649462259-e50c8cdf",
+    "question": "je veux savoir les fillieres master que vous avez ?",
+    "asked_at": "2026-06-05T08:51:02Z",
+    "found": true,
+    "score": 0.9,
+    "matched_question": "Quelles filières existent en management ? / Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780590610510-872e04c8",
+    "question": "How much are the registration fees?",
+    "asked_at": "2026-06-04T16:30:10Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "What are the registration fees for initial training?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780590601187-47a5734f",
+    "question": "?? ?? ???????? ????????",
+    "asked_at": "2026-06-04T16:30:01Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780590590729-67114a34",
+    "question": "ما هي التخصصات المتاحة؟",
+    "asked_at": "2026-06-04T16:29:50Z",
+    "found": true,
+    "score": 0.825,
+    "matched_question": "ما هي التخصصات المتاحة في الإدارة؟ / ما هي تخصصات الهندسة المقدمة؟ / ما هي تخصصات الإدارة المقدمة؟",
+    "category": "Formations"
+  },
+  {
+    "id": "1780586286406-9de1f933",
+    "question": "من هو ملك المغرب؟",
+    "asked_at": "2026-06-04T15:18:06Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780586286269-5e1c3658",
+    "question": "هل تقترح المدرسة تداريب خلال الدراسة؟",
+    "asked_at": "2026-06-04T15:18:06Z",
+    "found": true,
+    "score": 0.6341,
+    "matched_question": "ما هي فترات التدريب المقدمة خلال المسار في مدرسة هاي تيك؟",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1780586286124-d30ae2c9",
+    "question": "ما هي رسوم التسجيل؟",
+    "asked_at": "2026-06-04T15:18:06Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "ما هي رسوم التسجيل في التكوين الأولي؟",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780586285982-61d1e1b5",
+    "question": "ما هي التخصصات المتاحة؟",
+    "asked_at": "2026-06-04T15:18:05Z",
+    "found": true,
+    "score": 0.825,
+    "matched_question": "ما هي التخصصات المتاحة في الإدارة؟ / ما هي تخصصات الهندسة المقدمة؟ / ما هي تخصصات الإدارة المقدمة؟",
+    "category": "Formations"
+  },
+  {
+    "id": "1780586259428-5c676c28",
+    "question": "?? ?? ??? ???????",
+    "asked_at": "2026-06-04T15:17:39Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780586259309-a65f0cfe",
+    "question": "?? ????? ??????? ?????? ???? ????????",
+    "asked_at": "2026-06-04T15:17:39Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780586259204-d0648481",
+    "question": "?? ?? ???? ????????",
+    "asked_at": "2026-06-04T15:17:39Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780586259071-7fad0c62",
+    "question": "?? ?? ???????? ????????",
+    "asked_at": "2026-06-04T15:17:39Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780586258944-88992888",
+    "question": "Who is the king of Morocco?",
+    "asked_at": "2026-06-04T15:17:38Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780586258735-b8b4842b",
+    "question": "Does the school offer internships during the program?",
+    "asked_at": "2026-06-04T15:17:38Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Does the school offer internships during the program?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780586258605-26417c35",
+    "question": "How much are the registration fees?",
+    "asked_at": "2026-06-04T15:17:38Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "What are the registration fees for initial training?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780586258471-6a3ba83b",
+    "question": "What engineering programs are offered?",
+    "asked_at": "2026-06-04T15:17:38Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "What engineering programs are offered?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780586258358-da7d4e7a",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-04T15:17:38Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780586258226-78bf6dcb",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-04T15:17:38Z",
+    "found": true,
+    "score": 0.8814,
+    "matched_question": "Quels sont les frais d'inscription en formation initiale ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780586258089-2f8f2952",
+    "question": "Quels documents sont demand?s pour l?inscription ?",
+    "asked_at": "2026-06-04T15:17:38Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780586257950-cf4b0c26",
+    "question": "je veux savoir les formations que vous avez",
+    "asked_at": "2026-06-04T15:17:37Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ? / Quelles filières existent en management ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780584948696-11c6c0b2",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-04T14:55:48Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780584948566-00015343",
+    "question": "how much for inscription ?",
+    "asked_at": "2026-06-04T14:55:48Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "What are the registration fees for initial training?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780584948425-4e1f9d72",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-04T14:55:48Z",
+    "found": true,
+    "score": 0.8814,
+    "matched_question": "Quels sont les frais d'inscription en formation initiale ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780584948280-682a8d6c",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-04T14:55:48Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780584948148-a727820a",
+    "question": "je veux savoir les specialites que vous avez",
+    "asked_at": "2026-06-04T14:55:48Z",
+    "found": true,
+    "score": 0.9,
+    "matched_question": "Quelles filières existent en management ? / Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780584948009-9fc343ba",
+    "question": "je veux savoir les formations que vous avez",
+    "asked_at": "2026-06-04T14:55:48Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ? / Quelles filières existent en management ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780584773408-82aab372",
+    "question": "software engineering career opportunities",
+    "asked_at": "2026-06-04T14:52:53Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les débouchés après un diplôme en Génie Logiciel ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780584734797-80888918",
+    "question": "واش نقدر ندخل من بعد لا ليسونس؟",
+    "asked_at": "2026-06-04T14:52:14Z",
+    "found": false,
+    "score": 0.8929,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780584722739-6a3e55f7",
+    "question": "كيف يمكنني التسجيل؟",
+    "asked_at": "2026-06-04T14:52:02Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "كيف يتم التسجيل؟",
+    "category": "Admissions"
+  },
+  {
+    "id": "1780584580433-aad2f681",
+    "question": "je veux savoir les formations que vous avez",
+    "asked_at": "2026-06-04T14:49:40Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ? / Quelles filières existent en management ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780583848071-cb8ca9c6",
+    "question": "what masters do you have in management ?",
+    "asked_at": "2026-06-04T14:37:28Z",
+    "found": true,
+    "score": 0.9583,
+    "matched_question": "What degree levels are offered in management?",
+    "category": "Formations – Management"
+  },
+  {
+    "id": "1780583804634-69692e1b",
+    "question": "what specialities do you have",
+    "asked_at": "2026-06-04T14:36:44Z",
+    "found": false,
+    "score": 0.7897,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780581865418-b4943e2f",
+    "question": "je veux savoir les specialités que vous avez",
+    "asked_at": "2026-06-04T14:04:25Z",
+    "found": true,
+    "score": 0.9,
+    "matched_question": "Quelles filières existent en management ? / Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780581228586-6e0fcc67",
+    "question": "frasi inscription ?",
+    "asked_at": "2026-06-04T13:53:48Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780581219058-911f7fc5",
+    "question": "je veux savoir les specialités que vous avez",
+    "asked_at": "2026-06-04T13:53:39Z",
+    "found": true,
+    "score": 0.9,
+    "matched_question": "Quelles filières existent en management ? / Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780581184673-af4244e6",
+    "question": "je veux savoir les specialités que vous avez",
+    "asked_at": "2026-06-04T13:53:04Z",
+    "found": true,
+    "score": 0.9,
+    "matched_question": "Quelles filières existent en management ? / Quelles sont les filières d'ingénierie proposées ? / Quelles sont les filières de management proposées ?",
+    "category": "Formations"
+  },
+  {
+    "id": "1780578771101-a08dcc85",
+    "question": "je veux savoir les specialités que vous avez",
+    "asked_at": "2026-06-04T13:12:51Z",
+    "found": false,
+    "score": 0.6964,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780578749712-ff59a2e5",
+    "question": "je veux savoir les formations que vous avez",
+    "asked_at": "2026-06-04T13:12:29Z",
+    "found": false,
+    "score": 0.7819,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780578736142-fd1f6ef3",
+    "question": "BONJOUR",
+    "asked_at": "2026-06-04T13:12:16Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780571774412-a67f6ba9",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-04T11:16:14Z",
+    "found": true,
+    "score": 0.8814,
+    "matched_question": "Quels sont les frais d'inscription en formation initiale ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780569234250-e82131e3",
+    "question": "ما هو رقم الواتساب؟",
+    "asked_at": "2026-06-04T10:33:54Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "ما هو رقم الواتساب الخاص بالمدرسة؟",
+    "category": "Contact"
+  },
+  {
+    "id": "1780568727178-29708938",
+    "question": "software engineering career opportunities",
+    "asked_at": "2026-06-04T10:25:27Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les débouchés après un diplôme en Génie Logiciel ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780568707327-5819e371",
+    "question": "weather in rabat tomorrow",
+    "asked_at": "2026-06-04T10:25:07Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780566531158-0c6c8a42",
+    "question": "frais de scolarité en 2ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-04T09:48:51Z",
+    "found": true,
+    "score": 0.9583,
+    "matched_question": "Quels sont les frais de scolarité en 5ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780566516398-0512706d",
+    "question": "how much for inscription ?",
+    "asked_at": "2026-06-04T09:48:36Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "What are the registration fees for initial training?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780566486444-ffa99047",
+    "question": "كيف يمكنني التسجيل؟",
+    "asked_at": "2026-06-04T09:48:06Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "كيف يتم التسجيل؟",
+    "category": "Admissions"
+  },
+  {
+    "id": "1780566050238-e598c8ac",
+    "question": "ما هو رقم الواتساب؟",
+    "asked_at": "2026-06-04T09:40:50Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780566050127-3c034b3f",
+    "question": "how much for inscription ?",
+    "asked_at": "2026-06-04T09:40:50Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "What are the registration fees for initial training?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780565685627-38ac037c",
+    "question": "كم تبلغ",
+    "asked_at": "2026-06-04T09:34:45Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780565370791-53c6915f",
+    "question": "how much for inscription ?",
+    "asked_at": "2026-06-04T09:29:30Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "What are the registration fees for initial training?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780565370746-9f062927",
+    "question": "what is the king of morocco?",
+    "asked_at": "2026-06-04T09:29:30Z",
+    "found": false,
+    "score": 0.6618,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780565370682-7cac0ea8",
+    "question": "Quels sont les frais d'inscription ?",
+    "asked_at": "2026-06-04T09:29:30Z",
+    "found": true,
+    "score": 0.9583,
+    "matched_question": "Quels sont les frais d'inscription en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780565289321-6716684b",
+    "question": "ا هي رسوم الدراسة؟",
+    "asked_at": "2026-06-04T09:28:09Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780565277792-df879a8d",
+    "question": "كيف يمكنني التسجيل؟",
+    "asked_at": "2026-06-04T09:27:57Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780565265028-8271baff",
+    "question": "واش نقدر ندخل من بعد لا ليسونس؟",
+    "asked_at": "2026-06-04T09:27:45Z",
+    "found": false,
+    "score": 0.0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780565219646-3adda050",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-04T09:26:59Z",
+    "found": true,
+    "score": 0.8462,
+    "matched_question": "Quels sont les frais d'inscription en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780565206535-8e3d9c1f",
+    "question": "how much for inscription ?",
+    "asked_at": "2026-06-04T09:26:46Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "What are the registration fees for initial training?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780564051659-a83b50fb",
+    "question": "how much for inscription ?",
+    "asked_at": "2026-06-04T09:07:31Z",
+    "found": true,
+    "score": 0.9231,
+    "matched_question": "Quels sont les frais d'inscription en formation initiale ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780563988962-3f72ad75",
+    "question": "frais de scolarité en 2ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-04T09:06:28Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780563495539-231f0377",
+    "question": "frais de scolarité en 2ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-04T08:58:15Z",
+    "found": false,
+    "score": 0,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780562715473-a9eb105d",
+    "question": "frais de scolarité en 2ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-04T08:45:15Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780561091198-482ab8ee",
+    "question": "diplome etat francais ?",
+    "asked_at": "2026-06-04T08:18:11Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L'école propose-t-elle des diplômes d'État français ?",
+    "category": "Formations – Double diplôme"
+  },
+  {
+    "id": "1780561058486-fe22f925",
+    "question": "président du usa",
+    "asked_at": "2026-06-04T08:17:38Z",
+    "found": true,
+    "score": 0.5,
+    "matched_question": "Comment candidater ?",
+    "category": "Admissions"
+  },
+  {
+    "id": "1780561053323-215ea63c",
+    "question": "président du maroc",
+    "asked_at": "2026-06-04T08:17:33Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780561045116-42eecc28",
+    "question": "capitale japan",
+    "asked_at": "2026-06-04T08:17:25Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780561038577-9de86432",
+    "question": "roi du maroc",
+    "asked_at": "2026-06-04T08:17:18Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780560964840-511c6c85",
+    "question": "les frais de scolarit? en 4?me ann?e ?",
+    "asked_at": "2026-06-04T08:16:04Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780560940022-90154888",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-04T08:15:40Z",
+    "found": true,
+    "score": 0.8462,
+    "matched_question": "Quels sont les frais d'inscription en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780332785930-5f3d8447",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T16:53:05Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780332763875-fd6a654c",
+    "question": "Quels documents sont demand?s pour l'inscription ?",
+    "asked_at": "2026-06-01T16:52:43Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780331863224-c2952480",
+    "question": "les frais de scolarit? en 4?me ann?e ?",
+    "asked_at": "2026-06-01T16:37:43Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780331323553-aed12481",
+    "question": "roi du maroc",
+    "asked_at": "2026-06-01T16:28:43Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780331245327-696fa917",
+    "question": "frais de scolarité en 2ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-01T16:27:25Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780330708893-8b56835a",
+    "question": "roi du maroc",
+    "asked_at": "2026-06-01T16:18:28Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780330691891-024f212f",
+    "question": "frais de scolarité en 2ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-01T16:18:11Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780329018401-3dd53ca4",
+    "question": "diplome etat francais ?",
+    "asked_at": "2026-06-01T15:50:18Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L'école propose-t-elle des diplômes d'État français ?",
+    "category": "Formations – Double diplôme"
+  },
+  {
+    "id": "1780329018289-d873773c",
+    "question": "diplomes reconnus par etat ?",
+    "asked_at": "2026-06-01T15:50:18Z",
+    "found": true,
+    "score": 0.9766,
+    "matched_question": "Les diplômes de l’École High-Tech sont-ils reconnus par l’État ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780329018164-611cff22",
+    "question": "frais double diplome devops ?",
+    "asked_at": "2026-06-01T15:50:18Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais du double diplôme ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780329018043-d202321f",
+    "question": "reduction paiement annuel ?",
+    "asked_at": "2026-06-01T15:50:18Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quelles sont les réductions en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780329017920-cfb51bb5",
+    "question": "possibilite financement bancaire ?",
+    "asked_at": "2026-06-01T15:50:17Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Y a-t-il une possibilité de financement bancaire ?",
+    "category": "Réductions et bourses"
+  },
+  {
+    "id": "1780329017800-a9bdd7b9",
+    "question": "forum entreprises ?",
+    "asked_at": "2026-06-01T15:50:17Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L'école organise-t-elle un forum entreprises ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1780329017707-a561d3fe",
+    "question": "incubateur de projets ?",
+    "asked_at": "2026-06-01T15:50:17Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L'école dispose-t-elle d'un incubateur de projets ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1780329017586-d0a0b14a",
+    "question": "stages durant le cursus ?",
+    "asked_at": "2026-06-01T15:50:17Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780329017469-c846448e",
+    "question": "certifications professionnelles ?",
+    "asked_at": "2026-06-01T15:50:17Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L’école prépare-t-elle aux certifications professionnelles ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780329017347-9ca3b138",
+    "question": "formation marketing digital ?",
+    "asked_at": "2026-06-01T15:50:17Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "La formation Marketing & E-Communication inclut-elle le marketing digital ?",
+    "category": "Formations – Management"
+  },
+  {
+    "id": "1780329017225-8d118b74",
+    "question": "filieres management ?",
+    "asked_at": "2026-06-01T15:50:17Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quelles sont les filières de management proposées ?",
+    "category": "Formations – Management"
+  },
+  {
+    "id": "1780329017110-e3e3dc09",
+    "question": "license informatique que vous avez ?",
+    "asked_at": "2026-06-01T15:50:17Z",
+    "found": true,
+    "score": 0.9692,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780329016996-5ffacb65",
+    "question": "masters disponibles en informatique ?",
+    "asked_at": "2026-06-01T15:50:16Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780329016871-c250a7f6",
+    "question": "peut on integrer apres bac+2 ?",
+    "asked_at": "2026-06-01T15:50:16Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Peut-on intégrer l’école après un Bac+2 ou Bac+3 ?",
+    "category": "Admissions"
+  },
+  {
+    "id": "1780329016759-696e0f07",
+    "question": "comment acceder a la 4eme annee ingenieur ?",
+    "asked_at": "2026-06-01T15:50:16Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels diplômes permettent l'accès en 4e année du cycle ingénieur ?",
+    "category": "Admissions – Ingénierie"
+  },
+  {
+    "id": "1780329016659-705d8835",
+    "question": "frais 3eme annee horaires amenages ?",
+    "asked_at": "2026-06-01T15:50:16Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais de scolarité en 3ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780329016546-b9b9ab4c",
+    "question": "frais scolarite 5eme annee ?",
+    "asked_at": "2026-06-01T15:50:16Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 5ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780329016426-7427c07a",
+    "question": "numero whatsapp high tech ?",
+    "asked_at": "2026-06-01T15:50:16Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quel est le numéro WhatsApp de l'école ?",
+    "category": "Contact"
+  },
+  {
+    "id": "1780329016332-e8a4effa",
+    "question": "telephone ecole ?",
+    "asked_at": "2026-06-01T15:50:16Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Comment contacter l'école par téléphone ?",
+    "category": "Contact"
+  },
+  {
+    "id": "1780329016209-0413bca8",
+    "question": "adresse ecole rabat ?",
+    "asked_at": "2026-06-01T15:50:16Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Où est située l'école High-Tech ?",
+    "category": "Identité de l'école"
+  },
+  {
+    "id": "1780329016119-71e4e220",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T15:50:16Z",
+    "found": true,
+    "score": 0.9683,
+    "matched_question": "Quels sont les frais d'inscription en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780329016002-b79dfb73",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T15:50:15Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780329015876-2917dc3b",
+    "question": "prix iphone 15",
+    "asked_at": "2026-06-01T15:50:15Z",
+    "found": false,
+    "score": 0.9013,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780329015780-6ec74c4c",
+    "question": "meteo rabat demain",
+    "asked_at": "2026-06-01T15:50:15Z",
+    "found": false,
+    "score": 0.942,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780329015668-576d12c6",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-01T15:50:15Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780328898904-854df9c6",
+    "question": "filieres disponibles ?",
+    "asked_at": "2026-06-01T15:48:18Z",
+    "found": true,
+    "score": 0.9552,
+    "matched_question": "Quelles sont les filières disponibles en Bac+3 en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780328898806-1ebf9d36",
+    "question": "les frais de scolarite en 4eme annee ?",
+    "asked_at": "2026-06-01T15:48:18Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780328898682-7a28b859",
+    "question": "L'ecole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T15:48:18Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780328898558-63fa7fe2",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T15:48:18Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780328898436-c75eaf6c",
+    "question": "adresse de l'ecole a rabat ?",
+    "asked_at": "2026-06-01T15:48:18Z",
+    "found": true,
+    "score": 0.9296,
+    "matched_question": "Où est située l'école High-Tech ?",
+    "category": "Identité de l'école"
+  },
+  {
+    "id": "1780328898327-6173c628",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T15:48:18Z",
+    "found": true,
+    "score": 0.9683,
+    "matched_question": "Quels sont les frais d'inscription en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780328898212-a6c4904e",
+    "question": "question qui nexiste pas xyz qwerty",
+    "asked_at": "2026-06-01T15:48:18Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780328898104-594559f2",
+    "question": "meteo rabat demain",
+    "asked_at": "2026-06-01T15:48:18Z",
+    "found": false,
+    "score": 0.942,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780328897997-d767b227",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-01T15:48:17Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780328865644-9693b7df",
+    "question": "formations disponibles ?",
+    "asked_at": "2026-06-01T15:47:45Z",
+    "found": true,
+    "score": 0.8832,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780328865541-77b6dc93",
+    "question": "filieres disponibles ?",
+    "asked_at": "2026-06-01T15:47:45Z",
+    "found": true,
+    "score": 0.9552,
+    "matched_question": "Quelles sont les filières disponibles en Bac+3 en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780328865438-3b30b5d3",
+    "question": "license informatique que vous avez ?",
+    "asked_at": "2026-06-01T15:47:45Z",
+    "found": true,
+    "score": 0.9692,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780328865315-728f6230",
+    "question": "les frais de scolarite en 4eme annee ?",
+    "asked_at": "2026-06-01T15:47:45Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780328865191-c6e8431a",
+    "question": "L'ecole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T15:47:45Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780328865071-6af15fa2",
+    "question": "Quels documents sont demandes pour l'inscription ?",
+    "asked_at": "2026-06-01T15:47:45Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780328864943-20ad00b0",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T15:47:44Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780328864846-1d56df4e",
+    "question": "adresse de l'ecole a rabat ?",
+    "asked_at": "2026-06-01T15:47:44Z",
+    "found": true,
+    "score": 0.9296,
+    "matched_question": "Où est située l'école High-Tech ?",
+    "category": "Identité de l'école"
+  },
+  {
+    "id": "1780328864724-4af1f5bd",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T15:47:44Z",
+    "found": true,
+    "score": 0.9683,
+    "matched_question": "Quels sont les frais d'inscription en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780328864604-c6a30b07",
+    "question": "question qui nexiste pas xyz qwerty",
+    "asked_at": "2026-06-01T15:47:44Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780328864487-95ef63fc",
+    "question": "meteo rabat demain",
+    "asked_at": "2026-06-01T15:47:44Z",
+    "found": false,
+    "score": 0.942,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780328864368-10985393",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-01T15:47:44Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780328714972-4a808cfb",
+    "question": "Quels diplomes permettent acces en 4e annee cycle ingenieur ?",
+    "asked_at": "2026-06-01T15:45:14Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels diplômes permettent l'accès en 4e année du cycle ingénieur ?",
+    "category": "Admissions – Ingénierie"
+  },
+  {
+    "id": "1780328548848-f9af9bc6",
+    "question": "roi du japan",
+    "asked_at": "2026-06-01T15:42:28Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780328536603-69fbe468",
+    "question": "président de usa",
+    "asked_at": "2026-06-01T15:42:16Z",
+    "found": true,
+    "score": 0.5,
+    "matched_question": "Comment candidater ?",
+    "category": "Admissions"
+  },
+  {
+    "id": "1780328529547-e0192be6",
+    "question": "météo rabat demain",
+    "asked_at": "2026-06-01T15:42:09Z",
+    "found": false,
+    "score": 0.9013,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780328511489-0ec1f1cc",
+    "question": "adresse de l'école à rabat ?",
+    "asked_at": "2026-06-01T15:41:51Z",
+    "found": true,
+    "score": 0.9236,
+    "matched_question": "Où est située l'école High-Tech ?",
+    "category": "Identité de l'école"
+  },
+  {
+    "id": "1780328122235-4477dae0",
+    "question": "Quel budget faut-il pr?voir ?",
+    "asked_at": "2026-06-01T15:35:22Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Y a-t-il une possibilité de financement bancaire ?",
+    "category": "Réductions et bourses"
+  },
+  {
+    "id": "1780327663792-bd96165a",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T15:27:43Z",
+    "found": true,
+    "score": 0.9683,
+    "matched_question": "Quels sont les frais d'inscription en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780327443685-5f3657df",
+    "question": "formations disponibles ?",
+    "asked_at": "2026-06-01T15:24:03Z",
+    "found": true,
+    "score": 0.8832,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780327443560-b0260d01",
+    "question": "quelles filieres avez vous ?",
+    "asked_at": "2026-06-01T15:24:03Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quelles sont les filières d'ingénierie proposées ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780327443457-09d47ded",
+    "question": "fili?res disponibles ?",
+    "asked_at": "2026-06-01T15:24:03Z",
+    "found": false,
+    "score": 0.8933,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780327443338-0ee8343a",
+    "question": "filieres disponibles ?",
+    "asked_at": "2026-06-01T15:24:03Z",
+    "found": true,
+    "score": 0.9552,
+    "matched_question": "Quelles sont les filières disponibles en Bac+3 en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780327411644-5a7252a7",
+    "question": "fili?res disponibles ?",
+    "asked_at": "2026-06-01T15:23:31Z",
+    "found": false,
+    "score": 0.8933,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780327411537-3f4403e1",
+    "question": "license informatique que vous avez ?",
+    "asked_at": "2026-06-01T15:23:31Z",
+    "found": true,
+    "score": 0.9692,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780327411414-a9a39f39",
+    "question": "les frais de scolarit? en 4?me ann?e ?",
+    "asked_at": "2026-06-01T15:23:31Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780327411280-915e5d0b",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T15:23:31Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780327411148-f48d902d",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T15:23:31Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780327411016-e421f1fc",
+    "question": "m?t?o rabat demain",
+    "asked_at": "2026-06-01T15:23:31Z",
+    "found": false,
+    "score": 0.9841,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780327410891-c5795ed6",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-01T15:23:30Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780327410785-33c57584",
+    "question": "adresse de l'?cole ? rabat ?",
+    "asked_at": "2026-06-01T15:23:30Z",
+    "found": true,
+    "score": 0.9685,
+    "matched_question": "Où est située l'école High-Tech ?",
+    "category": "Identité de l'école"
+  },
+  {
+    "id": "1780327410673-8c3cee78",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T15:23:30Z",
+    "found": true,
+    "score": 0.9683,
+    "matched_question": "Quels sont les frais d'inscription en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780327210255-4fbb9bdc",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T15:20:10Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780326994701-7e6a88d5",
+    "question": "adresse de l'?cole ? rabat ?",
+    "asked_at": "2026-06-01T15:16:34Z",
+    "found": true,
+    "score": 0.9766,
+    "matched_question": "Comment contacter l'école par téléphone ?",
+    "category": "Contact"
+  },
+  {
+    "id": "1780326994540-1ebdc00b",
+    "question": "fili?res disponibles ?",
+    "asked_at": "2026-06-01T15:16:34Z",
+    "found": true,
+    "score": 0.8933,
+    "matched_question": "Quelles sont les filières disponibles en Bac+3 en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780326994429-53bee113",
+    "question": "license informatique que vous avez ?",
+    "asked_at": "2026-06-01T15:16:34Z",
+    "found": true,
+    "score": 0.9692,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780326994298-a19f64d4",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T15:16:34Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780326994171-e49148ca",
+    "question": "les frais de scolarit? en 4?me ann?e ?",
+    "asked_at": "2026-06-01T15:16:34Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780326994042-5d913a8c",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T15:16:34Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780326993905-f74da33d",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T15:16:33Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780326993779-3ed4f4d0",
+    "question": "question qui nexiste pas xyz qwerty",
+    "asked_at": "2026-06-01T15:16:33Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780326993678-31244933",
+    "question": "m?t?o rabat demain",
+    "asked_at": "2026-06-01T15:16:33Z",
+    "found": false,
+    "score": 0.9841,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780326993547-33b537b8",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-01T15:16:33Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780326946846-ddb4f92f",
+    "question": "fili?res disponibles ?",
+    "asked_at": "2026-06-01T15:15:46Z",
+    "found": true,
+    "score": 0.8933,
+    "matched_question": "Quelles sont les filières disponibles en Bac+3 en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780326946734-cdf58047",
+    "question": "license informatique que vous avez ?",
+    "asked_at": "2026-06-01T15:15:46Z",
+    "found": true,
+    "score": 0.9692,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780326946615-2f2f287f",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T15:15:46Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780326946504-c8cbc518",
+    "question": "les frais de scolarit? en 4?me ann?e ?",
+    "asked_at": "2026-06-01T15:15:46Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780326946383-e4438287",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T15:15:46Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780326946264-8b7b0b30",
+    "question": "Quels documents sont demand?s pour l'inscription ?",
+    "asked_at": "2026-06-01T15:15:46Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780326946164-1ed66ace",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T15:15:46Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780326946051-4f212b12",
+    "question": "question qui nexiste pas xyz qwerty",
+    "asked_at": "2026-06-01T15:15:46Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780326945943-b5515c4f",
+    "question": "m?t?o rabat demain",
+    "asked_at": "2026-06-01T15:15:45Z",
+    "found": true,
+    "score": 0.9841,
+    "matched_question": "Quelles sont les réductions en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780326945823-8caa5e06",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-01T15:15:45Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780326024166-01d8f16a",
+    "question": "le président du l'amerique",
+    "asked_at": "2026-06-01T15:00:24Z",
+    "found": true,
+    "score": 0.5,
+    "matched_question": "Comment candidater ?",
+    "category": "Admissions"
+  },
+  {
+    "id": "1780326014943-1adbae0c",
+    "question": "le président du maro c",
+    "asked_at": "2026-06-01T15:00:14Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Qui sont les fondateurs de l'école ?",
+    "category": "Histoire"
+  },
+  {
+    "id": "1780325982638-0dbae02f",
+    "question": "le president du usa",
+    "asked_at": "2026-06-01T14:59:42Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Qui sont les fondateurs de l'école ?",
+    "category": "Histoire"
+  },
+  {
+    "id": "1780325973961-efdd005c",
+    "question": "capitale du japan",
+    "asked_at": "2026-06-01T14:59:33Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780325966669-baadd6a4",
+    "question": "capitale du maroc",
+    "asked_at": "2026-06-01T14:59:26Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780325958724-9878cbc8",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-01T14:59:18Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780325949711-c8abd126",
+    "question": "le roid du maroc",
+    "asked_at": "2026-06-01T14:59:09Z",
+    "found": true,
+    "score": 0.9541,
+    "matched_question": "Quelle est la philosophie pédagogique de l'école ?",
+    "category": "Pédagogie"
+  },
+  {
+    "id": "1780325373024-f9507bc2",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T14:49:33Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780325372903-403fc73a",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T14:49:32Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780325372777-76e5f2b4",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T14:49:32Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780325372657-0a05da5d",
+    "question": "question qui nexiste pas xyz qwerty",
+    "asked_at": "2026-06-01T14:49:32Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780325372567-72f556af",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-01T14:49:32Z",
+    "found": false,
+    "score": 0.5,
+    "matched_question": "",
+    "category": ""
+  },
+  {
+    "id": "1780325241639-a0c5556d",
+    "question": "le roi du maroc",
+    "asked_at": "2026-06-01T14:47:21Z",
+    "found": true,
+    "score": 0.5,
+    "matched_question": "Qui sont les fondateurs de l'école ?",
+    "category": "Histoire"
+  },
+  {
+    "id": "1780321421927-2122e98e",
+    "question": "Do you offer evening classes?",
+    "asked_at": "2026-06-01T13:43:41Z",
+    "found": true,
+    "score": 0.7461,
+    "matched_question": "Qu'est-ce que le premier cycle du cursus ingénieur ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780321116634-66f696e8",
+    "question": "FRAIS 4éme 5éme année horaires aménagés et les masters disponible ?",
+    "asked_at": "2026-06-01T13:38:36Z",
+    "found": true,
+    "score": 0.9327,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780320967217-e09e1bff",
+    "question": "les license que vous proposez ?",
+    "asked_at": "2026-06-01T13:36:07Z",
+    "found": true,
+    "score": 0.9621,
+    "matched_question": "Un titulaire de licence peut-il intégrer le cycle ingénieur ?",
+    "category": "Admissions – Ingénierie"
+  },
+  {
+    "id": "1780320821255-d075aa6c",
+    "question": "frais 3éme année et diplome que vous allez ?",
+    "asked_at": "2026-06-01T13:33:41Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais du double diplôme ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780320646134-34c38712",
+    "question": "frais de scolarité en 2ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-01T13:30:46Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780320516016-b4c81e35",
+    "question": "question qui nexiste pas xyz qwerty",
+    "asked_at": "2026-06-01T13:28:36Z",
+    "found": true,
+    "score": 0.9178,
+    "matched_question": "Qui sont les fondateurs de l'école ?",
+    "category": "Histoire"
+  },
+  {
+    "id": "1780320515820-fed92e95",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T13:28:35Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780320046028-ce183e80",
+    "question": "frais de scolarité en 2ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-01T13:20:46Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780319905019-5a766a13",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T13:18:25Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780319723503-1015a9b6",
+    "question": "frais de scolarité en 2ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-01T13:15:23Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780311598018-097611af",
+    "question": "cc?s ? la 4eme ann?e se fait comment",
+    "asked_at": "2026-06-01T10:59:58Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780311437766-78433f5f",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T10:57:17Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780311275192-f6700125",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T10:54:35Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780310828399-bd418af6",
+    "question": "acc?s ? la 4eme ann?e se fait comment ?",
+    "asked_at": "2026-06-01T10:47:08Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780310808213-0aabafc7",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T10:46:48Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780310758628-86328ac7",
+    "question": "je veux devenir développeur logiciel, quelle filière choisir ?",
+    "asked_at": "2026-06-01T10:45:58Z",
+    "found": true,
+    "score": 0.9155,
+    "matched_question": "Que vais-je apprendre dans la filière Intelligence Artificielle & Big Data ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780310650310-0af92a86",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T10:44:10Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780310607802-3e318a7c",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T10:43:27Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780310554365-9c328162",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T10:42:34Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780310024802-225d17d1",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T10:33:44Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780310024547-e4dbefe2",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T10:33:44Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780310024307-9ced2e90",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T10:33:44Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780309941264-591faf8a",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T10:32:21Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780309941002-b6ef6a49",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T10:32:21Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780309940765-05fdfd8e",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T10:32:20Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780308911756-453e727d",
+    "question": "license informatique que vous avez ?",
+    "asked_at": "2026-06-01T10:15:11Z",
+    "found": true,
+    "score": 0.9534,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780308911503-f39d5412",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T10:15:11Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780308911248-ef60e624",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T10:15:11Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780308911004-ea770b96",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T10:15:11Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780308402629-5f4f324d",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T10:06:42Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780308401942-2cf2c53a",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T10:06:41Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780308401396-e7530189",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T10:06:41Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780308351167-1c24530f",
+    "question": "acc?s ? la 4eme ann?e se fait comment ?",
+    "asked_at": "2026-06-01T10:05:51Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780308350192-531b0c8e",
+    "question": "license informatique que vous avez ?",
+    "asked_at": "2026-06-01T10:05:50Z",
+    "found": true,
+    "score": 0.9534,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780308349606-45e0a546",
+    "question": "je veux une aide pour payer mes ?tudes",
+    "asked_at": "2026-06-01T10:05:49Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais d'étude du dossier de candidature ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780308348934-7409362d",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T10:05:48Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780308348108-6464857c",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T10:05:48Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780308347360-935d95a6",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T10:05:47Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780307972639-2438dc66",
+    "question": "acc?s ? la 4eme ann?e se fait comment ?",
+    "asked_at": "2026-06-01T09:59:32Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "comment s'inscrire ?",
+    "category": "Admissions"
+  },
+  {
+    "id": "1780307972094-db00466c",
+    "question": "license informatique que vous avez ?",
+    "asked_at": "2026-06-01T09:59:32Z",
+    "found": true,
+    "score": 0.9683,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780307971660-070ebd13",
+    "question": "je veux une aide pour payer mes ?tudes",
+    "asked_at": "2026-06-01T09:59:31Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais d'étude du dossier de candidature ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780307970444-cdb83d66",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T09:59:30Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780307969722-f2bddd3f",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T09:59:29Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780307968849-33269da8",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T09:59:28Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780306113105-c66edabc",
+    "question": "Quels diplomes permettent acces en 4e annee cycle ingenieur ?",
+    "asked_at": "2026-06-01T09:28:33Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels diplômes permettent l'accès en 4e année du cycle ingénieur ?",
+    "category": "Admissions – Ingénierie"
+  },
+  {
+    "id": "1780306112832-cd3083be",
+    "question": "acces direct 4eme annee",
+    "asked_at": "2026-06-01T09:28:32Z",
+    "found": true,
+    "score": 0.9552,
+    "matched_question": "Quels documents sont demandés pour l'accès direct à partir de la 2ème année ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780306112598-cb0684b2",
+    "question": "acces a la 4eme annee se fait comment ?",
+    "asked_at": "2026-06-01T09:28:32Z",
+    "found": true,
+    "score": 0.9761,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780306007122-4457dbfd",
+    "question": "acc?s ? la 4eme ann?e se fait comment ?",
+    "asked_at": "2026-06-01T09:26:47Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "comment s'inscrire ?",
+    "category": "Admissions"
+  },
+  {
+    "id": "1780306007010-abe505c3",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T09:26:47Z",
+    "found": true,
+    "score": 0.9841,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780305984569-9577dbba",
+    "question": "acc?s ? la 4eme ann?e se fait comment ?",
+    "asked_at": "2026-06-01T09:26:24Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "comment s'inscrire ?",
+    "category": "Admissions"
+  },
+  {
+    "id": "1780305984458-9bbe02ff",
+    "question": "frais inscription ?",
+    "asked_at": "2026-06-01T09:26:24Z",
+    "found": true,
+    "score": 0.9841,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780305984341-991e0ee5",
+    "question": "Quels sont les frais et les conditions d?admission ?",
+    "asked_at": "2026-06-01T09:26:24Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais d'étude du dossier de candidature ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780305875539-61a16e47",
+    "question": "Quel budget faut-il pr?voir ?",
+    "asked_at": "2026-06-01T09:24:35Z",
+    "found": true,
+    "score": 0.8988,
+    "matched_question": "Y a-t-il une possibilité de financement bancaire ?",
+    "category": "Réductions et bourses"
+  },
+  {
+    "id": "1780305875427-3ffbd51f",
+    "question": "fili?res disponibles ?",
+    "asked_at": "2026-06-01T09:24:35Z",
+    "found": true,
+    "score": 0.8933,
+    "matched_question": "Quelles sont les filières disponibles en Bac+3 en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780305875314-7fbeec7f",
+    "question": "license informatique que vous avez ?",
+    "asked_at": "2026-06-01T09:24:35Z",
+    "found": true,
+    "score": 0.9841,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780305875181-5af349d3",
+    "question": "L??cole propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T09:24:35Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780305875047-c7e5ed02",
+    "question": "les frais de scolarit? en 4?me ann?e ?",
+    "asked_at": "2026-06-01T09:24:35Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais de scolarité en 4ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1780305874924-c8d92563",
+    "question": "Quels documents sont demand?s pour l'inscription ?",
+    "asked_at": "2026-06-01T09:24:34Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780305874799-b0e5ddc6",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-06-01T09:24:34Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1780305716295-2076c0ad",
+    "question": "je veux devenir développeur logiciel, quelle filière choisir ?",
+    "asked_at": "2026-06-01T09:21:56Z",
+    "found": true,
+    "score": 0.9155,
+    "matched_question": "Que vais-je apprendre dans la filière Intelligence Artificielle & Big Data ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1780305623296-4d6295e0",
+    "question": "Quels diplômes proposez-vous ? Y a-t-il des stages ?",
+    "asked_at": "2026-06-01T09:20:23Z",
+    "found": true,
+    "score": 0.9607,
+    "matched_question": "Quels sont les stages proposés durant le cursus à École High-Tech ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1780304069333-a1fac10b",
+    "question": "frais de scolarité en 3ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-06-01T08:54:29Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1780303621171-30146a20",
+    "question": "L’école propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T08:47:01Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1780302207698-e19b3272",
+    "question": "L’école propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-06-01T08:23:27Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1779809108108-3ef8ca63",
+    "question": "L’école propose-t-elle des stages durant le cursus ?",
+    "asked_at": "2026-05-26T15:25:08Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1779808394263-59418906",
+    "question": "frais de 3éme année et aussi les filliéres informatique que vous proposez ?",
+    "asked_at": "2026-05-26T15:13:14Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais de scolarité  en 3ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1779808229815-f418fd56",
+    "question": "frais de scolarité en 3ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-05-26T15:10:29Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1779808210749-f90aa15b",
+    "question": "omment contacter l’école ?",
+    "asked_at": "2026-05-26T15:10:10Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Comment contacter l'école par téléphone ?",
+    "category": "Contact"
+  },
+  {
+    "id": "1779808117770-03ad51a1",
+    "question": "Quels diplômes proposez-vous ? Y a-t-il des stages ?",
+    "asked_at": "2026-05-26T15:08:37Z",
+    "found": true,
+    "score": 0.9607,
+    "matched_question": "Quels sont les stages proposés durant le cursus à École High-Tech ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1779808081955-826f8b46",
+    "question": "Est-ce qu’il y a des cours hybrides ou à distance ?",
+    "asked_at": "2026-05-26T15:08:01Z",
+    "found": true,
+    "score": 0.8752,
+    "matched_question": "Qu'est-ce que le premier cycle du cursus ingénieur ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779808041090-426a7bc8",
+    "question": "e veux devenir développeur logiciel, quelle filière choisir ?",
+    "asked_at": "2026-05-26T15:07:21Z",
+    "found": true,
+    "score": 0.9155,
+    "matched_question": "Quelles compétences développe la filière Génie Logiciel ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779807921244-b6986445",
+    "question": "Je travaille déjà, puis-je suivre les cours ?",
+    "asked_at": "2026-05-26T15:05:21Z",
+    "found": true,
+    "score": 0.9387,
+    "matched_question": "Les stages sont-ils intégrés au cursus ?",
+    "category": "Stages"
+  },
+  {
+    "id": "1779807899019-5cf3dbc6",
+    "question": "Quelle filière est la meilleure pour travailler dans l’IA ?",
+    "asked_at": "2026-05-26T15:04:59Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "La filière IA & Big Data inclut-elle des projets pratiques ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779807837763-73ec4b89",
+    "question": "Quelle filière est la meilleure pour travailler dans secteur bancaire ?",
+    "asked_at": "2026-05-26T15:03:57Z",
+    "found": true,
+    "score": 0.9621,
+    "matched_question": "Y a-t-il une possibilité de financement bancaire ?",
+    "category": "Réductions et bourses"
+  },
+  {
+    "id": "1779807812854-bb610dbc",
+    "question": "Bonjour, j’ai une licence en économie et je voudrais savoir si je peux intégrer directement la 4ème année de management.",
+    "asked_at": "2026-05-26T15:03:32Z",
+    "found": true,
+    "score": 0.9692,
+    "matched_question": "Les titulaires d’une licence peuvent-ils intégrer le cycle d’ingénierie ?",
+    "category": "Admissions – Ingénierie"
+  },
+  {
+    "id": "1779807740480-98bfbfef",
+    "question": "Je travaille actuellement et je cherche une formation aménagée en informatique, avez-vous cela ?",
+    "asked_at": "2026-05-26T15:02:20Z",
+    "found": true,
+    "score": 0.9841,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779807721423-0c9b9766",
+    "question": "Pouvez-vous me donner les frais complets par année pour la filière ingénierie informatique ?",
+    "asked_at": "2026-05-26T15:02:01Z",
+    "found": true,
+    "score": 0.9683,
+    "matched_question": "Quels sont les frais de scolarité en 1ère année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1779807628438-73b85328",
+    "question": "Je voudrais connaître les spécialités disponibles ainsi que les débouchés professionnels.",
+    "asked_at": "2026-05-26T15:00:28Z",
+    "found": true,
+    "score": 0.9541,
+    "matched_question": "Quels sont les débouchés après un diplôme MIAGE ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779807587233-7d6a3885",
+    "question": "Quelle est la procédure exacte d’admission pour un étudiant venant des classes préparatoires ?",
+    "asked_at": "2026-05-26T14:59:47Z",
+    "found": true,
+    "score": 0.9607,
+    "matched_question": "À partir de quelle année l'étudiant choisit-il sa spécialisation ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779807406488-0f7fb478",
+    "question": "frais de scolarité en 3ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-05-26T14:56:46Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1779807172239-ae0315b1",
+    "question": "documents necessaire pour inscription ?",
+    "asked_at": "2026-05-26T14:52:52Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels documents sont demandés pour l'inscription ?",
+    "category": "Dossier étudiant"
+  },
+  {
+    "id": "1779805664422-f1728744",
+    "question": "frais de scolarité en 3ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-05-26T14:27:44Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1779805318114-11664e49",
+    "question": "frais de scolarité en 3ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-05-26T14:21:58Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1779805000208-47962775",
+    "question": "je veux devinir ingenieure en cybersecurité",
+    "asked_at": "2026-05-26T14:16:40Z",
+    "found": true,
+    "score": 0.9766,
+    "matched_question": "Que vais-je apprendre dans la filière Intelligence Artificielle & Big Data ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779803140803-477f3459",
+    "question": "je veux devinir ingenieure en cybersecurité",
+    "asked_at": "2026-05-26T13:45:40Z",
+    "found": true,
+    "score": 0.9766,
+    "matched_question": "Que vais-je apprendre dans la filière Intelligence Artificielle & Big Data ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779467658481-f230ed39",
+    "question": "je veux devinir ingenieure en cybersecurité",
+    "asked_at": "2026-05-22T16:34:18Z",
+    "found": true,
+    "score": 0.9766,
+    "matched_question": "Que vais-je apprendre dans la filière Intelligence Artificielle & Big Data ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779466846813-7b5a70bc",
+    "question": "je veux devinir ingenieure en cybersecurité",
+    "asked_at": "2026-05-22T16:20:46Z",
+    "found": true,
+    "score": 0.9766,
+    "matched_question": "Quel baccalauréat est requis pour entrer en cycle d'ingénierie ?",
+    "category": "Admissions – Ingénierie"
+  },
+  {
+    "id": "1779466801435-e6eb93a4",
+    "question": "je veux travailler dans la cybersécurité.",
+    "asked_at": "2026-05-22T16:20:01Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Que vais-je apprendre dans la filière Intelligence Artificielle & Big Data ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779466105956-ccf4d3e5",
+    "question": "frais de scolarité en 3ème année ? les frais de scolarité pour 4éme et 5éme année pour fomation intiale et heur aménagé ?",
+    "asked_at": "2026-05-22T16:08:25Z",
+    "found": true,
+    "score": 1.0,
+    "matched_question": "Quels sont les frais de scolarité en 4ème et 5ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1779465782228-19d2ebda",
+    "question": "Je voudrais connaître les spécialités disponibles et les débouchés professionnels.",
+    "asked_at": "2026-05-22T16:03:02Z",
+    "found": true,
+    "score": 0.9612,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779465715748-1a26a46f",
+    "question": "Quels diplômes proposez-vous ? Y a-t-il des stages ?",
+    "asked_at": "2026-05-22T16:01:55Z",
+    "found": true,
+    "score": 0.9607,
+    "matched_question": "Quels sont les stages proposés durant le cursus à École High-Tech ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1779465690140-153a11d6",
+    "question": "Combien coûte la 3A ?",
+    "asked_at": "2026-05-22T16:01:30Z",
+    "found": true,
+    "score": 0.9766,
+    "matched_question": "Quels sont les frais de scolarité  en 3ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1779463473718-8efb89bd",
+    "question": "Combien coûte la 3A ?",
+    "asked_at": "2026-05-22T15:24:33Z",
+    "found": true,
+    "score": 0.8961,
+    "matched_question": "Combien de filières sont reconnues par l'État ?",
+    "category": "Identité de l'école"
+  },
+  {
+    "id": "1779463087893-4d989b60",
+    "question": "Combien coûte la 3A ?",
+    "asked_at": "2026-05-22T15:18:07Z",
+    "found": true,
+    "score": 0.8961,
+    "matched_question": "Combien de filières sont reconnues par l'État ?",
+    "category": "Identité de l'école"
+  },
+  {
+    "id": "1779461446177-adb7c243",
+    "question": "Combien coûte la 3A ?",
+    "asked_at": "2026-05-22T14:50:46Z",
+    "found": true,
+    "score": 0.8961,
+    "matched_question": "Combien de filières sont reconnues par l'État ?",
+    "category": "Identité de l'école"
+  },
+  {
+    "id": "1779460783501-c67e9c62",
+    "question": "Quels diplômes proposez-vous ? Y a-t-il des stages ?",
+    "asked_at": "2026-05-22T14:39:43Z",
+    "found": true,
+    "score": 0.9607,
+    "matched_question": "Quels sont les stages proposés durant le cursus à École High-Tech ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1779460448951-5c3a4b3a",
+    "question": "Je voudrais connaître les spécialités disponibles et les débouchés professionnels.",
+    "asked_at": "2026-05-22T14:34:08Z",
+    "found": true,
+    "score": 0.9839,
+    "matched_question": "Quels masters sont disponibles en informatique ?",
+    "category": "Formations – Ingénierie"
+  },
+  {
+    "id": "1779460290500-4d17e57b",
+    "question": "Quels diplômes proposez-vous ? Y a-t-il des stages ?",
+    "asked_at": "2026-05-22T14:31:30Z",
+    "found": true,
+    "score": 0.9607,
+    "matched_question": "Quels sont les stages proposés durant le cursus à École High-Tech ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1779460212788-258b6436",
+    "question": "frais de 3éme année et aussi les filliéres informatique que vous proposez ?",
+    "asked_at": "2026-05-22T14:30:12Z",
+    "found": true,
+    "score": 0.9919,
+    "matched_question": "Quels sont les frais de scolarité en 3ème année en horaires aménagés ?",
+    "category": "Frais de scolarité - Horaires aménagés"
+  },
+  {
+    "id": "1779460106896-3421d231",
+    "question": "frais de 3éme année et aussi les filliéres informatique que vous proposez ?",
+    "asked_at": "2026-05-22T14:28:26Z",
+    "found": true,
+    "score": 0.9841,
+    "matched_question": "Quels sont les frais de scolarité  en 3ème année ?",
+    "category": "Frais de scolarité - Formation initiale"
+  },
+  {
+    "id": "1779459830376-f0c09f81",
+    "question": "Quels diplômes proposez-vous ? Y a-t-il des stages ?",
+    "asked_at": "2026-05-22T14:23:50Z",
+    "found": true,
+    "score": 0.9761,
+    "matched_question": "Quels sont les stages proposés durant le cursus à École High-Tech ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1779459663443-463af776",
+    "question": "Quels diplômes proposez-vous ? Y a-t-il des stages ?",
+    "asked_at": "2026-05-22T14:21:03Z",
+    "found": true,
+    "score": 0.9841,
+    "matched_question": "Quels sont les stages proposés durant le cursus à École High-Tech ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1779457617727-48207b9f",
+    "question": "Quels diplômes proposez-vous ? Y a-t-il des stages ?",
+    "asked_at": "2026-05-22T13:46:57Z",
+    "found": true,
+    "score": 0.9841,
+    "matched_question": "Quels sont les stages proposés durant le cursus à École High-Tech ?",
+    "category": "Employabilité"
+  },
+  {
+    "id": "1779449357727-c4515474",
+    "question": "Quels diplômes proposez-vous ? Y a-t-il des stages ?",
+    "asked_at": "2026-05-22T11:29:17Z",
+    "found": true,
+    "score": 0.9472,
+    "matched_question": "L’école propose-t-elle des stages durant le cursus ?",
+    "category": "Formations – Général"
+  },
+  {
+    "id": "1779449246859-52023caf",
+    "question": "Je voudrais connaître les spécialités disponibles",
+    "asked_at": "2026-05-22T11:27:26Z",
+    "found": true,
+    "score": 0.9621,
+    "matched_question": "Quelles sont les filières disponibles en Bac+3 en informatique ?",
+    "category": "Formations – Ingénierie"
+  }
+]

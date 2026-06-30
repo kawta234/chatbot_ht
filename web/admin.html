@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Back office FAQ High-Tech</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/hightech-logo.png" alt="ECOLE HIGH TECH - RECONNUE PAR L'ETAT" />
+        <div>
+          <p class="eyebrow">Ecole High-Tech</p>
+          <h1>Back office FAQ</h1>
+        </div>
+      </div>
+      <div id="adminStatus" class="admin-status hidden">
+        <span>Admin connecté</span>
+        <button id="logoutButton" class="secondary small-button" type="button">Déconnexion</button>
+      </div>
+    </header>
+
+    <main>
+      <section id="loginView" class="auth-shell" aria-labelledby="loginTitle">
+        <form id="loginForm" class="auth-panel">
+          <h2 id="loginTitle">Connexion admin</h2>
+          <p id="loginMessage" class="muted">Identifiez-vous pour accéder au back office.</p>
+
+          <label for="usernameInput">Utilisateur</label>
+          <input id="usernameInput" name="username" type="text" autocomplete="username" required />
+
+          <label for="passwordInput">Mot de passe</label>
+          <input id="passwordInput" name="password" type="password" autocomplete="current-password" required />
+
+          <button id="loginButton" type="submit">Se connecter</button>
+        </form>
+      </section>
+
+      <section id="adminView" class="admin-shell hidden" aria-labelledby="adminTitle">
+        <div class="admin-main-column">
+          <section class="user-questions-panel" aria-labelledby="userQuestionsTitle">
+            <div class="panel-head">
+              <div>
+                <h2 id="userQuestionsTitle">Questions utilisateurs</h2>
+                <p id="userQuestionCount" class="muted">0 question posée</p>
+              </div>
+              <button id="refreshQuestionsButton" class="secondary small-button" type="button">Actualiser</button>
+            </div>
+            <div id="userQuestionList" class="user-question-list"></div>
+          </section>
+
+          <section class="admin-list" aria-labelledby="adminTitle">
+            <div class="panel-head">
+              <div>
+                <h2 id="adminTitle">FAQ</h2>
+                <p id="faqCount" class="muted">0 question</p>
+              </div>
+              <div class="filters">
+                <label class="sr-only" for="adminSearch">Recherche</label>
+                <input id="adminSearch" type="search" placeholder="Recherche..." />
+                <label class="sr-only" for="categoryFilter">Catégorie</label>
+                <select id="categoryFilter">
+                  <option value="">Toutes les catégories</option>
+                </select>
+              </div>
+            </div>
+            <div id="faqList" class="faq-list"></div>
+          </section>
+        </div>
+
+        <section class="admin-form-panel" aria-labelledby="formTitle">
+          <div class="panel-head">
+            <div>
+              <h2 id="formTitle">Nouvelle question</h2>
+              <p id="formMode" class="muted">Ajout dans le fichier Excel</p>
+            </div>
+          </div>
+
+          <form id="faqForm" class="faq-form">
+            <input type="hidden" id="faqId" />
+
+            <label for="categoryInput">Catégorie</label>
+            <input id="categoryInput" name="category" type="text" list="categoryList" required />
+            <datalist id="categoryList"></datalist>
+
+            <label for="newQuestionInput">Question</label>
+            <textarea id="newQuestionInput" name="question" rows="3" required></textarea>
+
+            <label for="answerInput">Réponse</label>
+            <textarea id="answerInput" name="answer" rows="5" required></textarea>
+
+            <label for="tagsInput">Tags</label>
+            <input id="tagsInput" name="tags" type="text" />
+
+            <label for="sourceInput">Source</label>
+            <input id="sourceInput" name="source" type="url" placeholder="https://..." />
+
+            <div class="form-actions">
+              <button id="saveFaqButton" type="submit">Enregistrer</button>
+              <button id="resetFormButton" class="secondary" type="button">Annuler</button>
+            </div>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="admin.js?v=4"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>High-Tech FAQ Assistant</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/hightech-logo.png" alt="ECOLE HIGH TECH - RECONNUE PAR L'ETAT" />
+        <div>
+          <p class="eyebrow">Ecole High-Tech</p>
+          <h1>FAQ Assistant</h1>
+        </div>
+      </div>
+      <a class="candidate-link" href="https://registration.hightech.edu/" target="_blank" rel="noreferrer">Je candidate</a>
+    </header>
+
+    <main>
+      <section class="chat-shell public-chat" aria-labelledby="chatTitle">
+        <div class="chat-panel">
+          <div class="panel-head">
+            <div>
+              <h2 id="chatTitle">Chatbot FAQ</h2>
+              <p id="healthLine" class="muted">Chargement de la FAQ...</p>
+            </div>
+            <span class="status-dot" aria-hidden="true"></span>
+          </div>
+
+          <div id="messages" class="messages" aria-live="polite"></div>
+
+          <form id="chatForm" class="chat-form">
+            <label class="sr-only" for="questionInput">Question utilisateur</label>
+            <input
+              id="questionInput"
+              name="question"
+              type="text"
+              autocomplete="off"
+              placeholder="Posez une question..."
+              required
+            />
+            <button type="submit">Envoyer</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="chat.js?v=5"></script>
+  </body>
+</html>
